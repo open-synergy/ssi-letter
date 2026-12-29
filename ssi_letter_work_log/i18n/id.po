@@ -6,95 +6,98 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-letter-14/"
+"ssi_letter_work_log/id/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Language: id\n"
+"PO-Revision-Date: 2026-12-29 15:44+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__allowed_analytic_account_ids
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__allowed_analytic_account_ids
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__allowed_analytic_account_ids
 msgid "Analytic Accounts"
-msgstr ""
+msgstr "Akun Analitik"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__display_name
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__display_name
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nama Tampilan"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__excess_work
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__excess_work
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__excess_work
 msgid "Excess Work"
-msgstr ""
+msgstr "Kelebihan Pekerjaan"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__id
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__id
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ssi_letter_work_log
 #: model:ir.model,name:ssi_letter_work_log.model_incoming_letter
 msgid "Incoming Letter"
-msgstr ""
+msgstr "Surat Masuk"
 
 #. module: ssi_letter_work_log
 #: model:ir.model,name:ssi_letter_work_log.model_internal_memo
 msgid "Internal Memo"
-msgstr ""
+msgstr "Memo Internal"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter____last_update
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo____last_update
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter____last_update
 msgid "Last Modified on"
-msgstr ""
+msgstr "Terakhir Diubah pada"
 
 #. module: ssi_letter_work_log
 #: model:ir.model,name:ssi_letter_work_log.model_outgoing_letter
 msgid "Outgoing Letter"
-msgstr ""
+msgstr "Surat Keluar"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__remaining_work
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__remaining_work
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__remaining_work
 msgid "Remaining Work"
-msgstr ""
+msgstr "Sisa Pekerjaan"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__total_work
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__total_work
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__total_work
 msgid "Total Work"
-msgstr ""
+msgstr "Total Pekerjaan"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__work_estimation
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__work_estimation
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__work_estimation
 msgid "Work Estimation"
-msgstr ""
+msgstr "Estimasi Pekerjaan"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__work_log_analytic_account_id
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__work_log_analytic_account_id
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__work_log_analytic_account_id
 msgid "Work Log Analytic Account"
-msgstr ""
+msgstr "Akun Analitik Log Kerja"
 
 #. module: ssi_letter_work_log
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_incoming_letter__work_log_ids
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_internal_memo__work_log_ids
 #: model:ir.model.fields,field_description:ssi_letter_work_log.field_outgoing_letter__work_log_ids
 msgid "Work Logs"
-msgstr ""
+msgstr "Log Kerja"
