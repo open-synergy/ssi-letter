@@ -1,6 +1,6 @@
 # Deactivate Internal Memo Type
 
-> **Module:** ssi_letter
+> **Module:** `ssi_letter`
 >
 > **Model:** `internal_memo_type`
 >
