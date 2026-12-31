@@ -1,6 +1,6 @@
 # Approve Incoming Letter
 
-> **Module:** ssi_letter_documenso_signing
+> **Module:** `ssi_letter_documenso_signing`
 >
 > **Extends:** ssi_letter — model `incoming_letter`, aksi `05-approve`
 
