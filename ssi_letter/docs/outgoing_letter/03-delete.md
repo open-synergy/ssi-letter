@@ -1,6 +1,6 @@
 # Delete Outgoing Letter
 
-> **Module:** ssi_letter
+> **Module:** `ssi_letter`
 >
 > **Model:** `outgoing_letter`
 >

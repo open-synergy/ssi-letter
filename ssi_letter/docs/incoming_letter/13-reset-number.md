@@ -1,6 +1,6 @@
 # Reset Document Number — Incoming Letter
 
-> **Module:** ssi_letter
+> **Module:** `ssi_letter`
 >
 > **Model:** `incoming_letter`
 >
