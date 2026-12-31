@@ -1,6 +1,6 @@
 # Create Incoming Letter
 
-> **Module:** ssi_letter_operating_unit
+> **Module:** `ssi_letter_operating_unit`
 >
 > **Extends:** ssi_letter — model `incoming_letter`, aksi `01-create`
 
