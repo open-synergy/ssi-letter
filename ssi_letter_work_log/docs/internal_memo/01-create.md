@@ -1,6 +1,6 @@
 # Create Internal Memo
 
-> **Module:** ssi_letter_work_log
+> **Module:** `ssi_letter_work_log`
 >
 > **Extends:** ssi_letter — model `internal_memo`, aksi `01-create`
 
