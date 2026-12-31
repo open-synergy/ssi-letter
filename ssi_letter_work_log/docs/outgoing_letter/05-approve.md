@@ -1,6 +1,6 @@
 # Approve Outgoing Letter
 
-> **Module:** ssi_letter_work_log
+> **Module:** `ssi_letter_work_log`
 >
 > **Extends:** ssi_letter — model `outgoing_letter`, aksi `05-approve`
 
