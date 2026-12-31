@@ -1,6 +1,6 @@
 # Approve Internal Memo
 
-> **Module:** ssi_letter_documenso_signing
+> **Module:** `ssi_letter_documenso_signing`
 >
 > **Extends:** ssi_letter — model `internal_memo`, aksi `05-approve`
 
